@@ -1,0 +1,14 @@
+{
+  "name": "marmur-ui",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/cli.mjs",
+    "release": "node release.mjs"
+  }
+}

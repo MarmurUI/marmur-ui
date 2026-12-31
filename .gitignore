@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+# Made by npm run build
+packages/marmurui/registry
+packages/marmurui/styles
+packages/marmurui/docs
+packages/marmurui/LICENSE
+packages/icons/dist
+packages/icons/svg
+packages/icons/LICENSE

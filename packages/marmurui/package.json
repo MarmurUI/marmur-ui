@@ -1,0 +1,44 @@
+{
+  "name": "marmurui",
+  "version": "0.1.0",
+  "description": "Add Marmur UI components to a React project: accessible, themeable, built on React Aria and Tailwind CSS 4.",
+  "keywords": [
+    "react",
+    "components",
+    "design-system",
+    "ui",
+    "tailwindcss",
+    "react-aria",
+    "cli",
+    "marmur"
+  ],
+  "homepage": "https://marmurui.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarmurUI/marmur-ui.git",
+    "directory": "packages/marmurui"
+  },
+  "bugs": "https://github.com/MarmurUI/marmur-ui/issues",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "marmurui": "bin/marmurui.mjs"
+  },
+  "exports": {
+    "./styles.css": "./styles/index.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "registry",
+    "styles",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "scripts": {
+    "prepublishOnly": "node ../../ready.mjs"
+  }
+}

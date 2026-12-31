@@ -1,0 +1,50 @@
+/* Marmur UI. Shadows for the light and the dark theme. */
+:root {
+  --shadow-color-xs: rgb(0 0 0 / 0.05);
+  --shadow-color-sm-1: rgb(0 0 0 / 0.1);
+  --shadow-color-sm-2: rgb(0 0 0 / 0.1);
+  --shadow-color-md-1: rgb(0 0 0 / 0.1);
+  --shadow-color-md-2: rgb(0 0 0 / 0.06);
+  --shadow-color-lg-1: rgb(0 0 0 / 0.08);
+  --shadow-color-lg-2: rgb(0 0 0 / 0.03);
+  --shadow-color-lg-3: rgb(0 0 0 / 0.04);
+  --shadow-color-xl-1: rgb(0 0 0 / 0.08);
+  --shadow-color-xl-2: rgb(0 0 0 / 0.03);
+  --shadow-color-xl-3: rgb(0 0 0 / 0.04);
+  --shadow-color-2xl-1: rgb(0 0 0 / 0.18);
+  --shadow-color-2xl-2: rgb(0 0 0 / 0.04);
+  --shadow-color-3xl-1: rgb(0 0 0 / 0.14);
+  --shadow-color-3xl-2: rgb(0 0 0 / 0.04);
+  --shadow-color-skeuomorphic-edge: rgb(0 0 0 / 0.18);
+  --shadow-color-skeuomorphic-bottom: rgb(0 0 0 / 0.05);
+}
+
+.dark {
+  --shadow-color-xs: rgb(0 0 0 / 0.3);
+  --shadow-color-sm-1: rgb(0 0 0 / 0.4);
+  --shadow-color-sm-2: rgb(0 0 0 / 0.4);
+  --shadow-color-md-1: rgb(0 0 0 / 0.4);
+  --shadow-color-md-2: rgb(0 0 0 / 0.3);
+  --shadow-color-lg-1: rgb(0 0 0 / 0.5);
+  --shadow-color-lg-2: rgb(0 0 0 / 0.3);
+  --shadow-color-lg-3: rgb(0 0 0 / 0.3);
+  --shadow-color-xl-1: rgb(0 0 0 / 0.5);
+  --shadow-color-xl-2: rgb(0 0 0 / 0.3);
+  --shadow-color-xl-3: rgb(0 0 0 / 0.3);
+  --shadow-color-2xl-1: rgb(0 0 0 / 0.6);
+  --shadow-color-2xl-2: rgb(0 0 0 / 0.3);
+  --shadow-color-3xl-1: rgb(0 0 0 / 0.6);
+  --shadow-color-3xl-2: rgb(0 0 0 / 0.3);
+}
+
+@theme inline {
+  --shadow-xs: 0 1px 2px var(--shadow-color-xs);
+  --shadow-sm: 0 1px 3px var(--shadow-color-sm-1), 0 1px 2px -1px var(--shadow-color-sm-2);
+  --shadow-md: 0 4px 6px -1px var(--shadow-color-md-1), 0 2px 4px -2px var(--shadow-color-md-2);
+  --shadow-lg: 0 12px 16px -4px var(--shadow-color-lg-1), 0 4px 6px -2px var(--shadow-color-lg-2), 0 2px 2px -1px var(--shadow-color-lg-3);
+  --shadow-xl: 0 20px 24px -4px var(--shadow-color-xl-1), 0 8px 8px -4px var(--shadow-color-xl-2), 0 3px 3px -1.5px var(--shadow-color-xl-3);
+  --shadow-2xl: 0 24px 48px -12px var(--shadow-color-2xl-1), 0 4px 4px -2px var(--shadow-color-2xl-2);
+  --shadow-3xl: 0 32px 64px -12px var(--shadow-color-3xl-1), 0 5px 5px -2.5px var(--shadow-color-3xl-2);
+  --shadow-skeuomorphic: inset 0 0 0 1px var(--shadow-color-skeuomorphic-edge), inset 0 -2px 0 var(--shadow-color-skeuomorphic-bottom);
+  --shadow-xs-skeuomorphic: inset 0 0 0 1px var(--shadow-color-skeuomorphic-edge), inset 0 -2px 0 var(--shadow-color-skeuomorphic-bottom), 0 1px 2px var(--shadow-color-xs);
+}

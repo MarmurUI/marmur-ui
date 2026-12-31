@@ -1,0 +1,21 @@
+# A tag such as v0.1.1 sends both packages to npm. A version that is already there is skipped.
+# npm trusts this file by its name and needs no token: https://docs.npmjs.com/trusted-publishers
+name: Publish
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm run build
+      - run: npm test
+      - run: npm run release

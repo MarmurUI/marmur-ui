@@ -1,0 +1,1463 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "marmur",
+  "homepage": "https://marmurui.com",
+  "items": [
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Sections that open and close one under another, for questions and answers or rare settings.",
+      "docs": "import { Accordion, AccordionItem } from \"@/components/accordion\"\n\n<Accordion>\n  <AccordionItem id=\"refund\" title=\"Can I get a refund?\">Yes, within 30 days.</AccordionItem>\n  <AccordionItem id=\"team\" title=\"Can I add my team?\">Yes, on any plan.</AccordionItem>\n</Accordion>",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": "Alert dialog",
+      "description": "Asks for a clear answer before something that cannot be undone. A click outside does not close it.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { AlertDialog, ModalTrigger } from \"@/components/modal\"\n\n<ModalTrigger>\n  <Button destructive>Delete</Button>\n  <AlertDialog title=\"Delete project?\" actions={<Button slot=\"close\" destructive>Delete</Button>} />\n</ModalTrigger>",
+      "categories": [
+        "Overlays"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/modal.json"
+      ],
+      "files": []
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "description": "A message inside the page: something failed, worked or needs attention.",
+      "docs": "import { Alert } from \"@/components/alert\"\n\n<Alert title=\"New version\">Reload to get it.</Alert>",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A person or a team as a small picture.",
+      "docs": "import { Avatar } from \"@/components/avatar\"\n\n<Avatar name=\"Anna Kovalenko\" />",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "A short status or label next to a name.",
+      "docs": "import { Badge } from \"@/components/badge\"\n\n<Badge color=\"success\">Paid</Badge>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "brand-icons",
+      "type": "registry:ui",
+      "title": "brand-icons",
+      "description": "A part the components share.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/brand-icons.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "Shows where the page sits and leads back up.",
+      "docs": "import { Breadcrumb } from \"@/components/breadcrumb\"\n\n<Breadcrumb items={[{ label: \"Projects\", href: \"/projects\" }, { label: \"Marmur\" }]} />",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "button-group",
+      "type": "registry:ui",
+      "title": "Button group",
+      "description": "Joins buttons that act on the same thing into one shape.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { ButtonGroup } from \"@/components/button-group\"\n\n<ButtonGroup aria-label=\"History\">\n  <Button>Undo</Button>\n  <Button>Redo</Button>\n</ButtonGroup>",
+      "categories": [
+        "Buttons"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/button-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Starts an action: save, publish, delete.",
+      "docs": "import { Button } from \"@/components/button\"\n\n<Button onPress={() => alert(\"Saved\")}>Save</Button>",
+      "categories": [
+        "Buttons"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/spinner.json"
+      ],
+      "files": [
+        {
+          "path": "components/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Groups content about one thing, with its own title and actions.",
+      "docs": "import { Card } from \"@/components/card\"\n\n<Card title=\"Pro plan\">Up to 20 people.</Card>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Turns one option on or off, or picks several from a list.",
+      "docs": "import { Checkbox } from \"@/components/checkbox\"\n\n<Checkbox>Allow comments</Checkbox>",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "code-block",
+      "type": "registry:ui",
+      "title": "Code block",
+      "description": "A piece of code to read and copy. Every example on this site uses it.",
+      "docs": "import { CodeBlock } from \"@/components/code-block\"\n\n<CodeBlock title=\"install.sh\">npm install</CodeBlock>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/scroll-area.json",
+        "https://marmurui.com/r/tooltip.json"
+      ],
+      "files": [
+        {
+          "path": "components/code-block.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "A select you can type into, for lists too long to scroll through.",
+      "docs": "import { Combobox, ComboboxItem } from \"@/components/combobox\"\n\n<Combobox label=\"Country\">\n  <ComboboxItem id=\"ua\">Ukraine</ComboboxItem>\n  <ComboboxItem id=\"pl\">Poland</ComboboxItem>\n</Combobox>",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/input-group.json",
+        "https://marmurui.com/r/listbox.json",
+        "https://marmurui.com/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "components/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "command-menu",
+      "type": "registry:ui",
+      "title": "Command menu",
+      "description": "A window that finds any page or action by name, from the keyboard. The search on this site is built on it.",
+      "docs": "import { CommandMenu, CommandMenuItem, CommandMenuSection } from \"@/components/command-menu\"\n\n<CommandMenu aria-label=\"Search the project\" isOpen>\n  <CommandMenuSection title=\"Go to\">\n    <CommandMenuItem href=\"/invoices\">Invoices</CommandMenuItem>\n    <CommandMenuItem href=\"/settings\">Settings</CommandMenuItem>\n  </CommandMenuSection>\n</CommandMenu>",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/kbd.json",
+        "https://marmurui.com/r/scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "components/command-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "cx",
+      "type": "registry:ui",
+      "title": "cx",
+      "description": "A part the components share.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/styles.json"
+      ],
+      "files": [
+        {
+          "path": "components/cx.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": "Drawer",
+      "description": "A panel that slides in from the edge of the screen. On a phone the navigation of this site opens in it.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { Drawer, DrawerTrigger } from \"@/components/drawer\"\n\n<DrawerTrigger>\n  <Button>Filters</Button>\n  <Drawer aria-label=\"Filters\" header=\"Filters\">\n    <p>Your filters</p>\n  </Drawer>\n</DrawerTrigger>",
+      "categories": [
+        "Overlays"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "dropdown",
+      "type": "registry:ui",
+      "title": "Dropdown",
+      "description": "A list of actions behind a button.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { Dropdown, DropdownItem, DropdownMenu } from \"@/components/dropdown\"\n\n<Dropdown>\n  <Button>Actions</Button>\n  <DropdownMenu>\n    <DropdownItem>Rename</DropdownItem>\n    <DropdownItem destructive>Delete</DropdownItem>\n  </DropdownMenu>\n</Dropdown>",
+      "categories": [
+        "Overlays"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/listbox.json",
+        "https://marmurui.com/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "components/dropdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "empty-state",
+      "type": "registry:ui",
+      "title": "Empty state",
+      "description": "Fills the place of a list that has nothing in it yet and says what to do next.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { EmptyState } from \"@/components/empty-state\"\n\n<EmptyState title=\"No projects yet\" actions={<Button size=\"md\">New Project</Button>}>\n  Projects keep files and people together.\n</EmptyState>",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/empty-state.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Label, control, hint and error as one unit. Input, select and the others already include it.",
+      "docs": "import { Input } from \"@/components/input\"\n\n<Input label=\"Project name\" hint=\"Up to 40 characters\" />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "icons",
+      "type": "registry:ui",
+      "title": "icons",
+      "description": "A part the components share.",
+      "dependencies": [
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/icons.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "input-group",
+      "type": "registry:ui",
+      "title": "Input group",
+      "description": "An input with something added on either side: an icon, text, a button or a list.",
+      "docs": "import { Input } from \"@/components/input\"\n\n<Input label=\"Website\" prefix=\"https://\" />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/listbox.json",
+        "https://marmurui.com/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "components/input-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "input-otp",
+      "type": "registry:ui",
+      "title": "Input OTP",
+      "description": "A one-time code from a message or an app, one box for each digit.",
+      "docs": "import { InputOTP } from \"@/components/input-otp\"\n\n<InputOTP label=\"Code\" onComplete={(code) => console.log(code)} />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json"
+      ],
+      "files": [
+        {
+          "path": "components/input-otp.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "One line of text.",
+      "docs": "import { Input } from \"@/components/input\"\n\n<Input label=\"Email\" />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/input-group.json"
+      ],
+      "files": [
+        {
+          "path": "components/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "A key or a shortcut.",
+      "docs": "import { Kbd } from \"@/components/kbd\"\n\n<Kbd>Esc</Kbd>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/kbd.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "link",
+      "type": "registry:ui",
+      "title": "Link",
+      "description": "Leads to another page.",
+      "docs": "import { Link } from \"@/components/link\"\n\n<Link href=\"/guide\">Read the guide</Link>",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/link.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "listbox",
+      "type": "registry:ui",
+      "title": "ListBox",
+      "description": "A list with a choice. Select and dropdown share its panel and row.",
+      "docs": "import { ListBox, ListBoxItem } from \"@/components/listbox\"\n\n<ListBox aria-label=\"Role\" selectionMode=\"single\">\n  <ListBoxItem id=\"editor\">Editor</ListBoxItem>\n  <ListBoxItem id=\"reader\">Reader</ListBoxItem>\n</ListBox>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/listbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "modal",
+      "type": "registry:ui",
+      "title": "Modal",
+      "description": "A window above the page for a short task. The buttons sit closer to the corner than the text sits to the edges.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { Input } from \"@/components/input\"\nimport { Modal, ModalTrigger } from \"@/components/modal\"\n\n<ModalTrigger>\n  <Button>Rename</Button>\n  <Modal title=\"Rename project\" actions={<Button slot=\"close\">Save</Button>}>\n    <Input label=\"Name\" />\n  </Modal>\n</ModalTrigger>",
+      "categories": [
+        "Overlays"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "components/modal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "number-field",
+      "type": "registry:ui",
+      "title": "Number field",
+      "description": "Takes digits only. Buttons and arrow keys step the value up and down.",
+      "docs": "import { NumberField } from \"@/components/number-field\"\n\n<NumberField label=\"Seats\" defaultValue={5} minValue={1} />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/input-group.json"
+      ],
+      "files": [
+        {
+          "path": "components/number-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Moves through a long list page by page.",
+      "docs": "import { Pagination } from \"@/components/pagination\"\n\n<Pagination total={10} onChange={(page) => console.log(page)} />",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/pagination.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "A small panel next to the control that opened it. Select and dropdown open in it.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { Popover, PopoverTrigger } from \"@/components/popover\"\nimport { Dialog } from \"react-aria-components\"\n\n<PopoverTrigger>\n  <Button>Share</Button>\n  <Popover>\n    <Dialog aria-label=\"Share\">Anyone with the link can read this project.</Dialog>\n  </Popover>\n</PopoverTrigger>",
+      "categories": [
+        "Overlays"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/listbox.json",
+        "https://marmurui.com/r/scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "components/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "progress-bar",
+      "type": "registry:ui",
+      "title": "Progress bar",
+      "description": "How much of a task is done, when you can tell.",
+      "docs": "import { ProgressBar } from \"@/components/progress-bar\"\n\n<ProgressBar label=\"Uploading\" value={64} />",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/progress-bar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio group",
+      "description": "One choice from a short list, with every option in view.",
+      "docs": "import { Radio, RadioGroup } from \"@/components/radio-group\"\n\n<RadioGroup label=\"Plan\" defaultValue=\"pro\">\n  <Radio value=\"free\">Free</Radio>\n  <Radio value=\"pro\">Pro</Radio>\n</RadioGroup>",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/checkbox.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json"
+      ],
+      "files": [
+        {
+          "path": "components/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll area",
+      "description": "A part of the page that scrolls on its own. The thin bar shows up when you point at the area or scroll it.",
+      "docs": "import { ScrollArea } from \"@/components/scroll-area\"\n\n<ScrollArea aria-label=\"Releases\" className=\"h-56\">\n  <p>Your long list</p>\n</ScrollArea>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "search-field",
+      "type": "registry:ui",
+      "title": "Search field",
+      "description": "An input for searching. Escape or the cross clears it.",
+      "docs": "import { SearchField } from \"@/components/input\"\n\n<SearchField aria-label=\"Search projects\" />",
+      "categories": [
+        "Forms"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/input.json"
+      ],
+      "files": []
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "segments",
+      "type": "registry:ui",
+      "title": "segments",
+      "description": "A part the components share.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/segments.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "One choice from a list that opens on click.",
+      "docs": "import { Select, SelectItem } from \"@/components/select\"\n\n<Select label=\"Role\">\n  <SelectItem id=\"editor\">Editor</SelectItem>\n  <SelectItem id=\"reader\">Reader</SelectItem>\n</Select>",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/field.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/listbox.json",
+        "https://marmurui.com/r/popover.json"
+      ],
+      "files": [
+        {
+          "path": "components/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "A thin line between two groups.",
+      "docs": "import { Separator } from \"@/components/separator\"\n\n<Separator />",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "sidebar",
+      "type": "registry:ui",
+      "title": "Sidebar",
+      "description": "The main navigation of an app, along the left edge. The list on the left of this page is this component.",
+      "docs": "import { Sidebar, SidebarGroup, SidebarItem } from \"@/components/sidebar\"\n\n<Sidebar aria-label=\"Workspace\">\n  <SidebarGroup title=\"Finance\" defaultExpanded>\n    <SidebarItem href=\"/invoices\" isCurrent>Invoices</SidebarItem>\n    <SidebarItem href=\"/payments\">Payments</SidebarItem>\n  </SidebarGroup>\n</Sidebar>",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json",
+        "https://marmurui.com/r/scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "components/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Grey shapes in place of content that is still loading.",
+      "docs": "import { Skeleton } from \"@/components/skeleton\"\n\n<Skeleton className=\"h-8 w-40\" />",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "Picks a number or a range by dragging, when an exact value is not needed.",
+      "docs": "import { Slider } from \"@/components/slider\"\n\n<Slider label=\"Volume\" defaultValue={60} />",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "social-button",
+      "type": "registry:ui",
+      "title": "Social button",
+      "description": "Signs in with an account from another service.",
+      "docs": "import { SocialButton } from \"@/components/social-button\"\n\n<SocialButton brand=\"google\" />",
+      "categories": [
+        "Buttons"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/brand-icons.json",
+        "https://marmurui.com/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "components/social-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "Something is loading and there is no telling how long.",
+      "docs": "import { Spinner } from \"@/components/spinner\"\n\n<Spinner />",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "styles",
+      "type": "registry:item",
+      "title": "Marmur UI styles",
+      "description": "Colors, type, sizes and shadows of Marmur UI.",
+      "dependencies": [
+        "marmurui@^0.1.0",
+        "@fontsource-variable/inter@^6.0.0"
+      ],
+      "css": {
+        "@import \"marmurui/styles.css\"": {}
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Turns a setting on or off right away, without a save button.",
+      "docs": "import { Switch } from \"@/components/switch\"\n\n<Switch>Email updates</Switch>",
+      "categories": [
+        "Forms"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/checkbox.json"
+      ],
+      "files": [
+        {
+          "path": "components/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "table-of-contents",
+      "type": "registry:ui",
+      "title": "Table of contents",
+      "description": "Lists the sections of a long page and marks the one you are reading. It is on the right of this page.",
+      "docs": "import { TableOfContents } from \"@/components/table-of-contents\"\n\n<TableOfContents items={[{ id: \"intro\", title: \"Intro\" }, { id: \"prices\", title: \"Prices\" }]} />",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json"
+      ],
+      "files": [
+        {
+          "path": "components/table-of-contents.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Rows of records with the same columns.",
+      "docs": "import { Table } from \"@/components/table\"\n\n<Table label=\"Invoices\" columns={[\"Project\", \"Amount\"]} end={[1]} rows={[[\"Website\", \"$1,200\"], [\"Logo\", \"$860\"]]} />",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/scroll-area.json"
+      ],
+      "files": [
+        {
+          "path": "components/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Switches between views of the same thing without leaving the page.",
+      "docs": "import { Tab, TabList, TabPanel, Tabs } from \"@/components/tabs\"\n\n<Tabs>\n  <TabList aria-label=\"Project\">\n    <Tab id=\"files\">Files</Tab>\n    <Tab id=\"people\">People</Tab>\n  </TabList>\n  <TabPanel id=\"files\">12 files</TabPanel>\n  <TabPanel id=\"people\">3 people</TabPanel>\n</Tabs>",
+      "categories": [
+        "Navigation"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/segments.json"
+      ],
+      "files": [
+        {
+          "path": "components/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "tag-group",
+      "type": "registry:ui",
+      "title": "Tag group",
+      "description": "Short labels you can pick, remove or follow.",
+      "docs": "import { Tag, TagGroup } from \"@/components/tag-group\"\n\n<TagGroup aria-label=\"Topics\" selectionMode=\"multiple\">\n  <Tag id=\"design\">Design</Tag>\n  <Tag id=\"code\">Code</Tag>\n</TagGroup>",
+      "categories": [
+        "Data display"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/tag-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Several lines of text.",
+      "docs": "import { Textarea } from \"@/components/input\"\n\n<Textarea label=\"Description\" />",
+      "categories": [
+        "Forms"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/input.json"
+      ],
+      "files": []
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "A short message in the corner about something that just happened.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { ToastRegion, toast } from \"@/components/toast\"\n\n// Once, at the root of the app\n<ToastRegion />\n\n// Anywhere\n<Button onPress={() => toast({ title: \"Saved\" })}>Save</Button>",
+      "categories": [
+        "Feedback"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/icons.json"
+      ],
+      "files": [
+        {
+          "path": "components/toast.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "toggle-button-group",
+      "type": "registry:ui",
+      "title": "Toggle button group",
+      "description": "One choice out of two to five, visible all at once. This site uses it to sort the overview.",
+      "docs": "import { ToggleButton, ToggleButtonGroup } from \"@/components/toggle-button-group\"\n\n<ToggleButtonGroup aria-label=\"Range\" defaultSelectedKeys={[\"day\"]}>\n  <ToggleButton id=\"day\">Day</ToggleButton>\n  <ToggleButton id=\"week\">Week</ToggleButton>\n</ToggleButtonGroup>",
+      "categories": [
+        "Buttons"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0"
+      ],
+      "registryDependencies": [
+        "https://marmurui.com/r/button.json",
+        "https://marmurui.com/r/cx.json",
+        "https://marmurui.com/r/segments.json"
+      ],
+      "files": [
+        {
+          "path": "components/toggle-button-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Names a control when you point at it or reach it with the keyboard.",
+      "docs": "import { Button } from \"@/components/button\"\nimport { Tooltip } from \"@/components/tooltip\"\nimport { CopyIcon } from \"@marmur/icons\"\n\n<Tooltip content=\"Copy link\">\n  <Button iconOnly aria-label=\"Copy link\"><CopyIcon /></Button>\n</Tooltip>",
+      "categories": [
+        "Overlays"
+      ],
+      "dependencies": [
+        "react-aria-components@^1.23.0",
+        "@marmur/icons@^0.1.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "slug": "button",
+      "group": "Buttons",
+      "title": "Button",
+      "text": "Starts an action: save, publish, delete."
+    },
+    {
+      "slug": "button-group",
+      "group": "Buttons",
+      "title": "Button group",
+      "text": "Joins buttons that act on the same thing into one shape."
+    },
+    {
+      "slug": "social-button",
+      "group": "Buttons",
+      "title": "Social button",
+      "text": "Signs in with an account from another service."
+    },
+    {
+      "slug": "toggle-button-group",
+      "group": "Buttons",
+      "title": "Toggle button group",
+      "text": "One choice out of two to five, visible all at once. This site uses it to sort the overview."
+    },
+    {
+      "slug": "checkbox",
+      "group": "Forms",
+      "title": "Checkbox",
+      "text": "Turns one option on or off, or picks several from a list."
+    },
+    {
+      "slug": "combobox",
+      "group": "Forms",
+      "title": "Combobox",
+      "text": "A select you can type into, for lists too long to scroll through."
+    },
+    {
+      "slug": "field",
+      "group": "Forms",
+      "title": "Field",
+      "text": "Label, control, hint and error as one unit. Input, select and the others already include it."
+    },
+    {
+      "slug": "input",
+      "group": "Forms",
+      "title": "Input",
+      "text": "One line of text."
+    },
+    {
+      "slug": "input-group",
+      "group": "Forms",
+      "title": "Input group",
+      "text": "An input with something added on either side: an icon, text, a button or a list."
+    },
+    {
+      "slug": "input-otp",
+      "group": "Forms",
+      "title": "Input OTP",
+      "text": "A one-time code from a message or an app, one box for each digit."
+    },
+    {
+      "slug": "number-field",
+      "group": "Forms",
+      "title": "Number field",
+      "text": "Takes digits only. Buttons and arrow keys step the value up and down."
+    },
+    {
+      "slug": "radio-group",
+      "group": "Forms",
+      "title": "Radio group",
+      "text": "One choice from a short list, with every option in view."
+    },
+    {
+      "slug": "search-field",
+      "group": "Forms",
+      "title": "Search field",
+      "text": "An input for searching. Escape or the cross clears it."
+    },
+    {
+      "slug": "select",
+      "group": "Forms",
+      "title": "Select",
+      "text": "One choice from a list that opens on click."
+    },
+    {
+      "slug": "slider",
+      "group": "Forms",
+      "title": "Slider",
+      "text": "Picks a number or a range by dragging, when an exact value is not needed."
+    },
+    {
+      "slug": "switch",
+      "group": "Forms",
+      "title": "Switch",
+      "text": "Turns a setting on or off right away, without a save button."
+    },
+    {
+      "slug": "textarea",
+      "group": "Forms",
+      "title": "Textarea",
+      "text": "Several lines of text."
+    },
+    {
+      "slug": "alert-dialog",
+      "group": "Overlays",
+      "title": "Alert dialog",
+      "text": "Asks for a clear answer before something that cannot be undone. A click outside does not close it."
+    },
+    {
+      "slug": "drawer",
+      "group": "Overlays",
+      "title": "Drawer",
+      "text": "A panel that slides in from the edge of the screen. On a phone the navigation of this site opens in it."
+    },
+    {
+      "slug": "dropdown",
+      "group": "Overlays",
+      "title": "Dropdown",
+      "text": "A list of actions behind a button."
+    },
+    {
+      "slug": "modal",
+      "group": "Overlays",
+      "title": "Modal",
+      "text": "A window above the page for a short task. The buttons sit closer to the corner than the text sits to the edges."
+    },
+    {
+      "slug": "popover",
+      "group": "Overlays",
+      "title": "Popover",
+      "text": "A small panel next to the control that opened it. Select and dropdown open in it."
+    },
+    {
+      "slug": "tooltip",
+      "group": "Overlays",
+      "title": "Tooltip",
+      "text": "Names a control when you point at it or reach it with the keyboard."
+    },
+    {
+      "slug": "accordion",
+      "group": "Navigation",
+      "title": "Accordion",
+      "text": "Sections that open and close one under another, for questions and answers or rare settings."
+    },
+    {
+      "slug": "breadcrumb",
+      "group": "Navigation",
+      "title": "Breadcrumb",
+      "text": "Shows where the page sits and leads back up."
+    },
+    {
+      "slug": "command-menu",
+      "group": "Navigation",
+      "title": "Command menu",
+      "text": "A window that finds any page or action by name, from the keyboard. The search on this site is built on it."
+    },
+    {
+      "slug": "link",
+      "group": "Navigation",
+      "title": "Link",
+      "text": "Leads to another page."
+    },
+    {
+      "slug": "pagination",
+      "group": "Navigation",
+      "title": "Pagination",
+      "text": "Moves through a long list page by page."
+    },
+    {
+      "slug": "sidebar",
+      "group": "Navigation",
+      "title": "Sidebar",
+      "text": "The main navigation of an app, along the left edge. The list on the left of this page is this component."
+    },
+    {
+      "slug": "table-of-contents",
+      "group": "Navigation",
+      "title": "Table of contents",
+      "text": "Lists the sections of a long page and marks the one you are reading. It is on the right of this page."
+    },
+    {
+      "slug": "tabs",
+      "group": "Navigation",
+      "title": "Tabs",
+      "text": "Switches between views of the same thing without leaving the page."
+    },
+    {
+      "slug": "alert",
+      "group": "Feedback",
+      "title": "Alert",
+      "text": "A message inside the page: something failed, worked or needs attention."
+    },
+    {
+      "slug": "empty-state",
+      "group": "Feedback",
+      "title": "Empty state",
+      "text": "Fills the place of a list that has nothing in it yet and says what to do next."
+    },
+    {
+      "slug": "progress-bar",
+      "group": "Feedback",
+      "title": "Progress bar",
+      "text": "How much of a task is done, when you can tell."
+    },
+    {
+      "slug": "skeleton",
+      "group": "Feedback",
+      "title": "Skeleton",
+      "text": "Grey shapes in place of content that is still loading."
+    },
+    {
+      "slug": "spinner",
+      "group": "Feedback",
+      "title": "Spinner",
+      "text": "Something is loading and there is no telling how long."
+    },
+    {
+      "slug": "toast",
+      "group": "Feedback",
+      "title": "Toast",
+      "text": "A short message in the corner about something that just happened."
+    },
+    {
+      "slug": "avatar",
+      "group": "Data display",
+      "title": "Avatar",
+      "text": "A person or a team as a small picture."
+    },
+    {
+      "slug": "badge",
+      "group": "Data display",
+      "title": "Badge",
+      "text": "A short status or label next to a name."
+    },
+    {
+      "slug": "card",
+      "group": "Data display",
+      "title": "Card",
+      "text": "Groups content about one thing, with its own title and actions."
+    },
+    {
+      "slug": "code-block",
+      "group": "Data display",
+      "title": "Code block",
+      "text": "A piece of code to read and copy. Every example on this site uses it."
+    },
+    {
+      "slug": "kbd",
+      "group": "Data display",
+      "title": "Kbd",
+      "text": "A key or a shortcut."
+    },
+    {
+      "slug": "listbox",
+      "group": "Data display",
+      "title": "ListBox",
+      "text": "A list with a choice. Select and dropdown share its panel and row."
+    },
+    {
+      "slug": "scroll-area",
+      "group": "Data display",
+      "title": "Scroll area",
+      "text": "A part of the page that scrolls on its own. The thin bar shows up when you point at the area or scroll it."
+    },
+    {
+      "slug": "separator",
+      "group": "Data display",
+      "title": "Separator",
+      "text": "A thin line between two groups."
+    },
+    {
+      "slug": "table",
+      "group": "Data display",
+      "title": "Table",
+      "text": "Rows of records with the same columns."
+    },
+    {
+      "slug": "tag-group",
+      "group": "Data display",
+      "title": "Tag group",
+      "text": "Short labels you can pick, remove or follow."
+    }
+  ]
+}
