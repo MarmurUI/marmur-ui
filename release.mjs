@@ -1,9 +1,9 @@
-/* Publishes both packages, icons first, because the components depend on them.
+/* Publishes the packages that are here, icons first, because the components depend on them.
      npm run release -- --dry-run   shows what would go to npm, sends nothing
      npm run release                publishes; npm asks to confirm each package in the browser
    A version that is already on npm is skipped, so after a failure just run it again. */
 import { spawnSync } from "node:child_process"
-import { readFileSync, readdirSync } from "node:fs"
+import { existsSync, readFileSync, readdirSync } from "node:fs"
 import { join } from "node:path"
 import { fileURLToPath } from "node:url"
 
@@ -16,7 +16,7 @@ const here = fileURLToPath(new URL(".", import.meta.url))
 const packed = readdirSync(here).filter((name) => name.endsWith(".tgz")).sort()
 const packages = packed.length
   ? packed.map((file) => { const [, name, version] = file.match(/^(.+?)-(\d+\.\d+\.\d+.*)\.tgz$/); return { cwd: here, what: [`./${file}`], name: name.replace(/^marmur-/, "@marmur/"), version } })
-  : ["icons", "marmurui"].map((folder) => {
+  : ["icons", "marmurui"].filter((folder) => existsSync(join(here, "packages", folder))).map((folder) => {
     const cwd = join(here, "packages", folder)
     return { cwd, what: [], ...JSON.parse(readFileSync(join(cwd, "package.json"), "utf8")) }
   })

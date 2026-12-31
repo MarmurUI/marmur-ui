@@ -1,4 +1,4 @@
-# A tag such as v0.1.1 sends both packages to npm. A version that is already there is skipped.
+# A tag such as v0.1.1 sends marmurui to npm. A version that is already there is skipped.
 # npm trusts this file by its name and needs no token: https://docs.npmjs.com/trusted-publishers
 name: Publish
 on:

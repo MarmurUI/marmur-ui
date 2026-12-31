@@ -1,6 +1,6 @@
 # Marmur UI
 
-A React design system: 47 accessible components on [React Aria](https://react-aria.adobe.com) and [Tailwind CSS 4](https://tailwindcss.com), 639 icons, a light and a dark theme. The components are copied into your project, so the code is yours to change.
+A React design system: 47 accessible components on [React Aria](https://react-aria.adobe.com) and [Tailwind CSS 4](https://tailwindcss.com), its own [icons](https://github.com/MarmurUI/icons), a light and a dark theme. The components are copied into your project, so the code is yours to change.
 
 Docs with live examples: [marmurui.com](https://marmurui.com)
 
@@ -12,7 +12,7 @@ In a React project with Tailwind CSS 4:
 npx marmurui@latest add button input
 ```
 
-Icons on their own: `npm install @marmur/icons`.
+The 639 icons are a package of their own, [@marmur/icons](https://github.com/MarmurUI/icons).
 
 ## With a coding agent
 
@@ -30,17 +30,15 @@ To see how a component works, run: npx marmurui docs <name>
 | --- | --- |
 | `components` | The components, the same files the command puts into a project |
 | `styles` | Colors, type, sizes and shadows as Tailwind CSS 4 themes |
-| `icons` | The icons as SVG |
 | `docs` | Examples, props and keyboard keys of every component |
 | `registry.json` | What each component needs |
 | `packages/marmurui` | The command, [marmurui](https://www.npmjs.com/package/marmurui) on npm |
-| `packages/icons` | [@marmur/icons](https://www.npmjs.com/package/@marmur/icons) on npm |
 
-`npm run build` puts both packages together, `npm test` checks the command. No packages to install, Node.js 22 is enough.
+`npm run build` puts the package together, `npm test` checks the command. No packages to install, Node.js 22 is enough.
 
 ## Ideas and bugs
 
-Open an [issue](../../issues). The components, styles, icons and docs come here from the source of the docs site, so a change to them is made there first: describe it in an issue rather than in a pull request.
+Open an [issue](../../issues). The components, styles and docs come here from the source of the docs site, so a change to them is made there first: describe it in an issue rather than in a pull request.
 
 ## License
 
